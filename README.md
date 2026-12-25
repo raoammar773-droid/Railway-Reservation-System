@@ -2,7 +2,7 @@
 
 An Object-Oriented **Railway Reservation System** built in **C++** that simulates a complete digital railway ticketing workflow—from passenger ticket booking and automated fare calculation to digital receipt generation, cancellations, and persistent file storage.
 
-![Railway Reservation System Showcase](showcase.jpg)
+![Railway Reservation System Showcase](project.jpeg)
 
 ---
 
